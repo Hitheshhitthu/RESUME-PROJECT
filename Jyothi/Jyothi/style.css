@@ -1,0 +1,115 @@
+/* ================= GLOBAL ================= */
+.stApp {
+    background: #0f1729; /* Dark navy background */
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ================= SIDEBAR ================= */
+section[data-testid="stSidebar"] {
+    background: #111827; /* Slightly lighter navy */
+    border-right: 1px solid rgba(255,255,255,0.08);
+}
+section[data-testid="stSidebar"] * {
+    color: white !important;
+}
+
+/* Sidebar menu buttons */
+.sidebar-btn {
+    display: block;
+    padding: 12px;
+    margin: 6px 0;
+    border-radius: 10px;
+    text-align: center;
+    background: #111827; /* default dark */
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.sidebar-btn:hover {
+    background: #1E3A8A; /* hover blue */
+}
+
+/* Highlight active menu */
+.active-menu {
+    background: #0f1729 !important; /* bright green highlight */
+    color: white !important;
+    font-weight: bold;
+    box-shadow: 0px 0px 12px #10b98199;
+}
+
+
+/* ================= LOGOUT BUTTON ================= */
+.stSidebar .stButton > button[kind="secondary"] {
+    background-color: #DC2626; /* Red */
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.stSidebar .stButton > button[kind="secondary"]:hover {
+    background-color: #B91C1C;
+}
+
+/* ================= OTHER COMPONENTS ================= */
+.hero {
+    background: #232a3b;
+    padding: 60px;
+    border-radius: 25px;
+    text-align: center;
+    color: white;
+    box-shadow: 0px 0px 25px rgba(30,58,138,0.35);
+}
+.hero h1 {
+    font-size: 58px;
+    font-weight: bold;
+}
+.hero p {
+    font-size: 22px;
+    color: #F3F4F6;
+}
+
+.stats-card {
+    background: #F3F4F6;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    color: #111827;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+.stats-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 0px 20px rgba(30,58,138,0.4);
+}
+.stats-card h1 {
+    color: #10B981;
+    font-size: 40px;
+}
+
+.stButton > button {
+    width: 100%;
+    border-radius: 12px;
+    border: none;
+    padding: 12px;
+    background: #10B981;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.stButton > button:hover {
+    transform: scale(1.02);
+    box-shadow: 0px 0px 15px #10b98180;
+}
+/* Remove sidebar button click animation */
+.sidebar-btn,
+.active-menu {
+    transform: none !important;
+    transition: none !important;
+}
+/* Override Streamlit default button press animation */
+.stButton > button {
+    transform: none !important;
+    transition: none !important;
+}
